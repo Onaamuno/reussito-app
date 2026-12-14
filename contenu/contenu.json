@@ -1,0 +1,13 @@
+{
+ "schema": 1,
+ "packs": [
+  {
+   "name": "test_iep",
+   "version": 1,
+   "path": "assets/concours_pro/iep/epreuve_14_app.json",
+   "file": "test_iep.json",
+   "sha256": "0aa4234646e5fd3e834b12c57736c8625b072d28ab2b8ec863bff1bd64de0a98",
+   "count": 60
+  }
+ ]
+}
