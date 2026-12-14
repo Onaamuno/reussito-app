@@ -1,0 +1,1202 @@
+[
+ {
+  "id": 7870500,
+  "isAnnale": true,
+  "examen": "CONCOURS",
+  "serie": "PRO",
+  "matiere": "Culture générale",
+  "sujet_label": "Épreuve 14 - Culture générale",
+  "enonce": "Quand le Burkina Faso a-t-il ratifié la Convention relative aux droits des personnes handicapées, et en quelle année celle-ci a-t-elle été adoptée ?",
+  "choix": [
+   "Le 23 juillet 2009 ; en 1996",
+   "Le 23 juillet 2019 ; en 2006",
+   "Le 23 juillet 2009 ; en 2006",
+   "Le 23 juillet 1999 ; en 2006"
+  ],
+  "reponse_correcte": 2,
+  "corrige_modele": "Le 23 juillet 2009 ; en 2006",
+  "explication": "La Convention de 2006 a été ratifiée par le Burkina Faso le 23 juillet 2009. Source : Éducation inclusive : cadre international et national.",
+  "type": "qcm",
+  "points": 1.0
+ },
+ {
+  "id": 7870501,
+  "isAnnale": true,
+  "examen": "CONCOURS",
+  "serie": "PRO",
+  "matiere": "Culture générale",
+  "sujet_label": "Épreuve 14 - Culture générale",
+  "enonce": "Quel article de la Charte africaine des droits et du bien-être de l'enfant consacre le droit à l'éducation, et quel article les droits des enfants handicapés ?",
+  "choix": [
+   "L'article 11 ; l'article 21",
+   "L'article 13 ; l'article 11",
+   "L'article 11 ; l'article 13",
+   "L'article 11 ; l'article 31"
+  ],
+  "reponse_correcte": 2,
+  "corrige_modele": "L'article 11 ; l'article 13",
+  "explication": "L'article 11 consacre le droit à l'éducation et l'article 13 décrit les droits des enfants atteints d'une déficience. Source : Éducation inclusive : cadre international et national.",
+  "type": "qcm",
+  "points": 1.0
+ },
+ {
+  "id": 7870502,
+  "isAnnale": true,
+  "examen": "CONCOURS",
+  "serie": "PRO",
+  "matiere": "Culture générale",
+  "sujet_label": "Épreuve 14 - Culture générale",
+  "enonce": "Quel texte de 1986 est jugé le plus important en faveur des personnes handicapées, et à quelle date a-t-il été adopté ?",
+  "choix": [
+   "La Zatu n°86/005 ; le 16 janvier 1986",
+   "La Zatu n°86/005 ; le 16 janvier 1996",
+   "Le Kiti n°86-149 ; le 16 janvier 1986",
+   "La Zatu n°86/005 ; le 30 avril 1986"
+  ],
+  "reponse_correcte": 0,
+  "corrige_modele": "La Zatu n°86/005 ; le 16 janvier 1986",
+  "explication": "La Zatu n°86/005/CNR/PRES du 16 janvier 1986 est le texte le plus important en faveur des personnes handicapées. Source : Éducation inclusive : cadre international et national.",
+  "type": "qcm",
+  "points": 1.0
+ },
+ {
+  "id": 7870503,
+  "isAnnale": true,
+  "examen": "CONCOURS",
+  "serie": "PRO",
+  "matiere": "Culture générale",
+  "sujet_label": "Épreuve 14 - Culture générale",
+  "enonce": "Quand la Stratégie nationale de développement de l'éducation inclusive a-t-elle été adoptée, et quelle période couvre-t-elle ?",
+  "choix": [
+   "Le 24 juillet 2018 ; 2018 à 2030",
+   "Le 24 juillet 2008 ; 2018 à 2022",
+   "Le 24 juillet 2018 ; 2018 à 2022",
+   "Le 24 juillet 2018 ; 2010 à 2015"
+  ],
+  "reponse_correcte": 2,
+  "corrige_modele": "Le 24 juillet 2018 ; 2018 à 2022",
+  "explication": "La SNDEI a été adoptée le 24 juillet 2018 pour la période 2018-2022. Source : Éducation inclusive : cadre international et national.",
+  "type": "qcm",
+  "points": 1.0
+ },
+ {
+  "id": 7870504,
+  "isAnnale": true,
+  "examen": "CONCOURS",
+  "serie": "PRO",
+  "matiere": "Culture générale",
+  "sujet_label": "Épreuve 14 - Culture générale",
+  "enonce": "Quelle période couvre le Programme sectoriel de l'éducation et de la formation, et quelle est la première étape du dispositif d'inclusion ?",
+  "choix": [
+   "2017 à 2030 ; l'identification des enfants à besoins éducatifs spécifiques",
+   "2017 à 2030 ; le diagnostic médico-social",
+   "2017 à 2025 ; l'identification des enfants à besoins éducatifs spécifiques",
+   "2017 à 2030 ; l'orientation"
+  ],
+  "reponse_correcte": 0,
+  "corrige_modele": "2017 à 2030 ; l'identification des enfants à besoins éducatifs spécifiques",
+  "explication": "Le PSEF couvre 2017-2030 ; le dispositif d'inclusion commence par l'identification des enfants à besoins éducatifs spécifiques. Source : Éducation inclusive : cadre international et national.",
+  "type": "qcm",
+  "points": 1.0
+ },
+ {
+  "id": 7870505,
+  "isAnnale": true,
+  "examen": "CONCOURS",
+  "serie": "PRO",
+  "matiere": "Culture générale",
+  "sujet_label": "Épreuve 14 - Culture générale",
+  "enonce": "Que proclame l'article 3 de la loi d'orientation de l'éducation, et sur quelle base ce droit s'exerce-t-il ?",
+  "choix": [
+   "Le droit à l'éducation sans discrimination ; le mérite scolaire",
+   "Le droit à l'éducation sans discrimination ; l'équité et l'égalité des chances",
+   "Le droit à l'éducation des nationaux burkinabè ; l'équité et l'égalité des chances",
+   "Le droit à l'éducation sans discrimination ; la capacité de paiement"
+  ],
+  "reponse_correcte": 1,
+  "corrige_modele": "Le droit à l'éducation sans discrimination ; l'équité et l'égalité des chances",
+  "explication": "Toute personne vivant au Burkina Faso a droit à l'éducation sans discrimination, sur la base de l'équité et de l'égalité des chances. Source : Loi n°013-2007/AN portant loi d'orientation de l'éducation, article 3.",
+  "type": "qcm",
+  "points": 1.0
+ },
+ {
+  "id": 7870506,
+  "isAnnale": true,
+  "examen": "CONCOURS",
+  "serie": "PRO",
+  "matiere": "Culture générale",
+  "sujet_label": "Épreuve 14 - Culture générale",
+  "enonce": "Où une personne handicapée a-t-elle priorité d'inscription selon la loi 012-2010, et que créer pour ceux qui ne peuvent suivre une scolarité à temps plein ?",
+  "choix": [
+   "Un centre spécialisé éloigné ; des unités d'enseignement",
+   "L'établissement ordinaire le plus proche de son domicile ; des internats fermés",
+   "L'établissement ordinaire le plus proche de son domicile ; aucune structure",
+   "L'établissement ordinaire le plus proche de son domicile ; des unités d'enseignement"
+  ],
+  "reponse_correcte": 3,
+  "corrige_modele": "L'établissement ordinaire le plus proche de son domicile ; des unités d'enseignement",
+  "explication": "La personne handicapée a priorité d'inscription dans l'établissement ordinaire le plus proche ; des unités d'enseignement accueillent ceux qui ne suivent pas à temps plein. Source : Loi n°012-2010/AN portant protection et promotion des droits des personnes handicapées, articles 10 et 11.",
+  "type": "qcm",
+  "points": 1.0
+ },
+ {
+  "id": 7870507,
+  "isAnnale": true,
+  "examen": "CONCOURS",
+  "serie": "PRO",
+  "matiere": "Culture générale",
+  "sujet_label": "Épreuve 14 - Culture générale",
+  "enonce": "Quand la Convention relative aux droits de l'enfant a-t-elle été adoptée, et par quelle instance ?",
+  "choix": [
+   "Le 20 novembre 1989 ; le Conseil de sécurité",
+   "Le 20 novembre 1999 ; l'Assemblée générale des Nations Unies",
+   "Le 20 novembre 1989 ; l'Assemblée générale des Nations Unies",
+   "Le 10 décembre 1989 ; l'Assemblée générale des Nations Unies"
+  ],
+  "reponse_correcte": 2,
+  "corrige_modele": "Le 20 novembre 1989 ; l'Assemblée générale des Nations Unies",
+  "explication": "La CDE a été adoptée par l'Assemblée générale des Nations Unies le 20 novembre 1989. Source : Droits de l'enfant : cadre international.",
+  "type": "qcm",
+  "points": 1.0
+ },
+ {
+  "id": 7870508,
+  "isAnnale": true,
+  "examen": "CONCOURS",
+  "serie": "PRO",
+  "matiere": "Culture générale",
+  "sujet_label": "Épreuve 14 - Culture générale",
+  "enonce": "Quelles sont les capitales de l'AES : Burkina Faso, Mali et Niger ?",
+  "choix": [
+   "Ouagadougou, Bamako et Dakar",
+   "Ouagadougou, Abidjan et Niamey",
+   "Lomé, Bamako et Niamey",
+   "Ouagadougou, Bamako et Niamey"
+  ],
+  "reponse_correcte": 3,
+  "corrige_modele": "Ouagadougou, Bamako et Niamey",
+  "explication": "Les capitales des trois États de l'AES sont Ouagadougou, Bamako et Niamey. Source : Confédération des États du Sahel (AES).",
+  "type": "qcm",
+  "points": 1.0
+ },
+ {
+  "id": 7870509,
+  "isAnnale": true,
+  "examen": "CONCOURS",
+  "serie": "PRO",
+  "matiere": "Culture générale",
+  "sujet_label": "Épreuve 14 - Culture générale",
+  "enonce": "Dans quelle situation administrative la PNG a-t-elle été adoptée en 2009, et de combien de communes ?",
+  "choix": [
+   "13 régions, 45 provinces ; 302 communes",
+   "13 régions, 45 provinces ; 351 communes",
+   "17 régions, 47 provinces ; 351 communes",
+   "13 régions, 47 provinces ; 351 communes"
+  ],
+  "reponse_correcte": 1,
+  "corrige_modele": "13 régions, 45 provinces ; 351 communes",
+  "explication": "À l'époque, le pays comptait 13 régions, 45 provinces et 351 communes ; le découpage de 2025 a porté ces chiffres à 17 régions et 47 provinces. Source : Politique nationale genre (2009).",
+  "type": "qcm",
+  "points": 1.0
+ },
+ {
+  "id": 7870510,
+  "isAnnale": true,
+  "examen": "CONCOURS",
+  "serie": "PRO",
+  "matiere": "Culture générale",
+  "sujet_label": "Épreuve 14 - Culture générale",
+  "enonce": "Quelle est la vision à terme de la PNG ?",
+  "choix": [
+   "Une société sans inégalités ni iniquités de genre, mais réservée aux zones urbaines",
+   "Une société sans inégalités ni iniquités de genre, assurant à tous les sécurités essentielles",
+   "Une société où les rôles des sexes sont figés par la tradition",
+   "Une société sans inégalités ni iniquités de genre, financée par l'aide extérieure"
+  ],
+  "reponse_correcte": 1,
+  "corrige_modele": "Une société sans inégalités ni iniquités de genre, assurant à tous les sécurités essentielles",
+  "explication": "La vision est une société débarrassée de toutes les formes d'inégalités et d'iniquités de genre, assurant à tous les sécurités essentielles. Source : Politique nationale genre (2009).",
+  "type": "qcm",
+  "points": 1.0
+ },
+ {
+  "id": 7870511,
+  "isAnnale": true,
+  "examen": "CONCOURS",
+  "serie": "PRO",
+  "matiere": "Culture générale",
+  "sujet_label": "Épreuve 14 - Culture générale",
+  "enonce": "Que dit l'article 143 de la Constitution à propos du territoire, et que prévoit l'article 144 ?",
+  "choix": [
+   "Il est organisé en collectivités territoriales ; la nomination des maires par le ministre",
+   "Il est organisé en circonscriptions de l'État ; la participation des populations à la libre administration",
+   "Il est organisé en collectivités territoriales ; la suppression des communes rurales",
+   "Il est organisé en collectivités territoriales ; la participation des populations à la libre administration"
+  ],
+  "reponse_correcte": 3,
+  "corrige_modele": "Il est organisé en collectivités territoriales ; la participation des populations à la libre administration",
+  "explication": "L'article 143 organise le territoire en collectivités territoriales ; l'article 144 prévoit la participation des populations à leur libre administration. Source : Politique nationale de décentralisation.",
+  "type": "qcm",
+  "points": 1.0
+ },
+ {
+  "id": 7870512,
+  "isAnnale": true,
+  "examen": "CONCOURS",
+  "serie": "PRO",
+  "matiere": "Culture générale",
+  "sujet_label": "Épreuve 14 - Culture générale",
+  "enonce": "Quel est le premier effet attendu de la Politique nationale de décentralisation, et combien d'objectifs spécifiques compte-t-elle ?",
+  "choix": [
+   "Des services publics locaux de qualité accessibles ; six objectifs",
+   "Des services publics locaux de qualité accessibles ; cinq objectifs",
+   "Un financement accru par l'aide extérieure ; six objectifs",
+   "Des services publics locaux de qualité accessibles ; douze objectifs"
+  ],
+  "reponse_correcte": 0,
+  "corrige_modele": "Des services publics locaux de qualité accessibles ; six objectifs",
+  "explication": "L'effet 1 est la disponibilité de services publics locaux de qualité ; la politique compte six objectifs spécifiques. Source : Politique nationale de décentralisation.",
+  "type": "qcm",
+  "points": 1.0
+ },
+ {
+  "id": 7870513,
+  "isAnnale": true,
+  "examen": "CONCOURS",
+  "serie": "PRO",
+  "matiere": "Culture générale",
+  "sujet_label": "Épreuve 14 - Culture générale",
+  "enonce": "Quel objectif spécifique de la décentralisation vise la gouvernance locale participative, et quel autre le financement ?",
+  "choix": [
+   "Le cinquième ; le sixième",
+   "Le troisième ; le quatrième",
+   "Le premier ; le quatrième",
+   "Le cinquième ; le quatrième"
+  ],
+  "reponse_correcte": 3,
+  "corrige_modele": "Le cinquième ; le quatrième",
+  "explication": "L'objectif 5 promeut la gouvernance locale participative et l'objectif 4 l'amélioration du financement de la décentralisation. Source : Politique nationale de décentralisation.",
+  "type": "qcm",
+  "points": 1.0
+ },
+ {
+  "id": 7870514,
+  "isAnnale": true,
+  "examen": "CONCOURS",
+  "serie": "PRO",
+  "matiere": "Culture générale",
+  "sujet_label": "Épreuve 14 - Culture générale",
+  "enonce": "Quelle ville est la plus arrosée parmi Banfora, Ouagadougou et Dori, et quelle est la durée de la saison sèche ?",
+  "choix": [
+   "Banfora, avec environ 1 200 mm ; deux à trois mois",
+   "Dori, avec environ 1 200 mm ; six à huit mois",
+   "Banfora, avec environ 1 200 mm ; six à huit mois",
+   "Ouagadougou, avec environ 1 200 mm ; six à huit mois"
+  ],
+  "reponse_correcte": 2,
+  "corrige_modele": "Banfora, avec environ 1 200 mm ; six à huit mois",
+  "explication": "Banfora reçoit environ 1 200 mm par an contre 750 mm à Ouagadougou et 590 mm à Dori ; la saison sèche dure six à huit mois. Source : Géographie du Burkina Faso : climat.",
+  "type": "qcm",
+  "points": 1.0
+ },
+ {
+  "id": 7870515,
+  "isAnnale": true,
+  "examen": "CONCOURS",
+  "serie": "PRO",
+  "matiere": "Culture générale",
+  "sujet_label": "Épreuve 14 - Culture générale",
+  "enonce": "Quand le franc CFA a-t-il été dévalué, et de quelle institution ce franc est-il la monnaie commune pour l'UEMOA ?",
+  "choix": [
+   "En janvier 1984 ; la BCEAO",
+   "En janvier 1994 ; la CEMAC",
+   "En janvier 1994 ; la BAD",
+   "En janvier 1994 ; la BCEAO"
+  ],
+  "reponse_correcte": 3,
+  "corrige_modele": "En janvier 1994 ; la BCEAO",
+  "explication": "Le franc CFA a été dévalué en janvier 1994 ; la BCEAO émet la monnaie commune de l'UEMOA. Source : Intégration régionale ouest-africaine.",
+  "type": "qcm",
+  "points": 1.0
+ },
+ {
+  "id": 7870516,
+  "isAnnale": true,
+  "examen": "CONCOURS",
+  "serie": "PRO",
+  "matiere": "Culture générale",
+  "sujet_label": "Épreuve 14 - Culture générale",
+  "enonce": "Quand la Constitution de la IVe République a-t-elle été adoptée par référendum, et quand est-elle entrée en vigueur ?",
+  "choix": [
+   "Le 2 juin 1991 ; le 11 juin 1991",
+   "Le 2 juin 1991 ; le 11 juillet 1991",
+   "Le 2 juin 1992 ; le 11 juin 1992",
+   "Le 2 juillet 1991 ; le 11 juin 1991"
+  ],
+  "reponse_correcte": 0,
+  "corrige_modele": "Le 2 juin 1991 ; le 11 juin 1991",
+  "explication": "La Constitution a été adoptée par référendum le 2 juin 1991 et est entrée en vigueur le 11 juin 1991. Source : Histoire du Burkina Faso, repères : la IVe République.",
+  "type": "qcm",
+  "points": 1.0
+ },
+ {
+  "id": 7870517,
+  "isAnnale": true,
+  "examen": "CONCOURS",
+  "serie": "PRO",
+  "matiere": "Culture générale",
+  "sujet_label": "Épreuve 14 - Culture générale",
+  "enonce": "Quel article de la Constitution a provoqué les manifestations de 2014, et quand Blaise Compaoré a-t-il démissionné ?",
+  "choix": [
+   "L'article 37 ; le 31 octobre 2015",
+   "L'article 37 ; le 31 octobre 2014",
+   "L'article 73 ; le 31 octobre 2014",
+   "L'article 37 ; le 15 octobre 2014"
+  ],
+  "reponse_correcte": 1,
+  "corrige_modele": "L'article 37 ; le 31 octobre 2014",
+  "explication": "La contestation de la révision de l'article 37 a conduit à la démission de Blaise Compaoré le 31 octobre 2014. Source : Histoire du Burkina Faso, repères : après 2014.",
+  "type": "qcm",
+  "points": 1.0
+ },
+ {
+  "id": 7870518,
+  "isAnnale": true,
+  "examen": "CONCOURS",
+  "serie": "PRO",
+  "matiere": "Culture générale",
+  "sujet_label": "Épreuve 14 - Culture générale",
+  "enonce": "Quel est le deuxième Objectif du Millénaire pour le Développement, et pour quelle échéance ?",
+  "choix": [
+   "Assurer l'éducation primaire universelle ; 2030",
+   "Assurer l'éducation primaire universelle ; 2015",
+   "Réduire la mortalité des enfants ; 2015",
+   "Promouvoir l'égalité des sexes ; 2015"
+  ],
+  "reponse_correcte": 1,
+  "corrige_modele": "Assurer l'éducation primaire universelle ; 2015",
+  "explication": "Le deuxième OMD est d'assurer l'éducation primaire universelle d'ici 2015. Source : Éducation inclusive : cadre international.",
+  "type": "qcm",
+  "points": 1.0
+ },
+ {
+  "id": 7870519,
+  "isAnnale": true,
+  "examen": "CONCOURS",
+  "serie": "PRO",
+  "matiere": "Culture générale",
+  "sujet_label": "Épreuve 14 - Culture générale",
+  "enonce": "Quelle organisation a adopté en 1960 la Convention contre la discrimination dans l'enseignement, et où siège-t-elle ?",
+  "choix": [
+   "L'UNESCO ; Paris",
+   "L'UNESCO ; Genève",
+   "L'UNICEF ; Paris",
+   "L'OIT ; Paris"
+  ],
+  "reponse_correcte": 0,
+  "corrige_modele": "L'UNESCO ; Paris",
+  "explication": "L'UNESCO a adopté en 1960 la Convention contre la discrimination dans l'enseignement ; elle siège à Paris. Source : Système des Nations Unies : institutions.",
+  "type": "qcm",
+  "points": 1.0
+ },
+ {
+  "id": 7870520,
+  "isAnnale": true,
+  "examen": "CONCOURS",
+  "serie": "PRO",
+  "matiere": "Spécialité",
+  "sujet_label": "Épreuve 14 - Spécialité",
+  "enonce": "À quels deux niveaux les barrières empêchent-elles la scolarisation, et quels enfants figurent parmi les exclus ?",
+  "choix": [
+   "L'accès et le maintien ; les filles et les enfants de familles nomades",
+   "L'accès et l'évaluation ; les filles et les enfants de familles nomades",
+   "L'accès et le maintien ; les enfants de familles aisées",
+   "L'accès et le maintien ; les enfants de fonctionnaires"
+  ],
+  "reponse_correcte": 0,
+  "corrige_modele": "L'accès et le maintien ; les filles et les enfants de familles nomades",
+  "explication": "Les barrières existent au niveau de l'accès et du maintien ; sont souvent exclus les filles, les enfants nomades, orphelins, réfugiés ou handicapés. Source : Manuel de formation des enseignants en éducation inclusive (édition de juillet 2012), module I, séquence 4.",
+  "type": "qcm",
+  "points": 1.0
+ },
+ {
+  "id": 7870521,
+  "isAnnale": true,
+  "examen": "CONCOURS",
+  "serie": "PRO",
+  "matiere": "Spécialité",
+  "sujet_label": "Épreuve 14 - Spécialité",
+  "enonce": "Quel signe peut indiquer un problème de vision chez un élève, et lequel un problème d'audition ?",
+  "choix": [
+   "Il regarde de très près pour lire ; il parle à voix basse sans gêne",
+   "Il lit sans effort au tableau ; il demande de parler plus fort",
+   "Il ferme souvent un œil ; il comprend mieux sans voir l'enseignant",
+   "Il regarde de très près pour lire ; il demande de parler plus fort"
+  ],
+  "reponse_correcte": 3,
+  "corrige_modele": "Il regarde de très près pour lire ; il demande de parler plus fort",
+  "explication": "Lire de très près est un signe visuel ; demander de parler plus fort est un signe auditif. Source : Manuel de formation des enseignants en éducation inclusive (édition de juillet 2012), module II, séquences 3.2.2 et 3.3.2.",
+  "type": "qcm",
+  "points": 1.0
+ },
+ {
+  "id": 7870522,
+  "isAnnale": true,
+  "examen": "CONCOURS",
+  "serie": "PRO",
+  "matiere": "Spécialité",
+  "sujet_label": "Épreuve 14 - Spécialité",
+  "enonce": "Pour quelle part des enfants l'origine de la déficience intellectuelle reste-t-elle inconnue, et que sont les enfants IMC ?",
+  "choix": [
+   "Plus d'un tiers ; des enfants dont les fonctions cérébrales sont atteintes sans déficit intellectuel forcé",
+   "Plus d'un tiers ; des enfants atteints de surdité profonde",
+   "Moins d'un dixième ; des enfants dont les fonctions cérébrales sont atteintes sans déficit intellectuel forcé",
+   "Plus de la moitié ; des enfants atteints de cécité"
+  ],
+  "reponse_correcte": 0,
+  "corrige_modele": "Plus d'un tiers ; des enfants dont les fonctions cérébrales sont atteintes sans déficit intellectuel forcé",
+  "explication": "Pour plus d'un tiers des enfants l'origine reste indéterminée ; les IMC ont des atteintes cérébrales sans que les capacités intellectuelles soient forcément altérées. Source : Manuel de formation des enseignants en éducation inclusive (édition de juillet 2012), module II, séquence 3.4.",
+  "type": "qcm",
+  "points": 1.0
+ },
+ {
+  "id": 7870523,
+  "isAnnale": true,
+  "examen": "CONCOURS",
+  "serie": "PRO",
+  "matiere": "Spécialité",
+  "sujet_label": "Épreuve 14 - Spécialité",
+  "enonce": "Que désignent l'hémiplégie et la paraplégie ?",
+  "choix": [
+   "La paralysie de la moitié du corps ; la paralysie des jambes et des bras",
+   "La paralysie de la moitié du corps ; la paralysie des deux jambes",
+   "La paralysie des deux jambes ; la paralysie de la moitié du corps",
+   "La paralysie d'un bras ; la paralysie du visage"
+  ],
+  "reponse_correcte": 1,
+  "corrige_modele": "La paralysie de la moitié du corps ; la paralysie des deux jambes",
+  "explication": "L'hémiplégie touche la moitié du corps, la paraplégie les deux jambes, la tétraplégie les jambes et les bras. Source : Manuel de formation des enseignants en éducation inclusive (édition de juillet 2012), module II, séquence 3.1.2.",
+  "type": "qcm",
+  "points": 1.0
+ },
+ {
+  "id": 7870524,
+  "isAnnale": true,
+  "examen": "CONCOURS",
+  "serie": "PRO",
+  "matiere": "Spécialité",
+  "sujet_label": "Épreuve 14 - Spécialité",
+  "enonce": "Quelle forme connue de l'éducation par les pairs le manuel cite-t-il, et vers quelle approche l'éducation inclusive conduit-elle ?",
+  "choix": [
+   "Le monitorat ; une approche centrée sur le maître",
+   "Le monitorat ; une approche centrée sur l'enfant",
+   "Le tutorat parental ; une approche centrée sur l'enfant",
+   "Le redoublement ; une approche centrée sur l'enfant"
+  ],
+  "reponse_correcte": 1,
+  "corrige_modele": "Le monitorat ; une approche centrée sur l'enfant",
+  "explication": "Le monitorat est une forme d'éducation par les pairs ; l'éducation inclusive prolonge l'approche centrée sur l'enfant de l'Éducation pour tous. Source : Manuel de formation des enseignants en éducation inclusive (édition de juillet 2012), module I, séquence 1.",
+  "type": "qcm",
+  "points": 1.0
+ },
+ {
+  "id": 7870525,
+  "isAnnale": true,
+  "examen": "CONCOURS",
+  "serie": "PRO",
+  "matiere": "Spécialité",
+  "sujet_label": "Épreuve 14 - Spécialité",
+  "enonce": "Comment une école inclusive est-elle préparée, et dès quand les enfants y apprennent-ils ensemble ?",
+  "choix": [
+   "Elle est aménagée au préalable ; à partir du post-primaire",
+   "Elle n'a besoin d'aucun aménagement ; dès la première année d'enseignement",
+   "Elle est aménagée au préalable ; après une sélection médicale",
+   "Elle est aménagée au préalable ; dès la première année d'enseignement"
+  ],
+  "reponse_correcte": 3,
+  "corrige_modele": "Elle est aménagée au préalable ; dès la première année d'enseignement",
+  "explication": "Les écoles inclusives sont aménagées (infrastructures, matériel, didactique, formation) et accueillent tous les apprenants ensemble dès la première année. Source : Profil Burkina Faso, Inclusion (Education Profiles), 2. Organisation scolaire.",
+  "type": "qcm",
+  "points": 1.0
+ },
+ {
+  "id": 7870526,
+  "isAnnale": true,
+  "examen": "CONCOURS",
+  "serie": "PRO",
+  "matiere": "Spécialité",
+  "sujet_label": "Épreuve 14 - Spécialité",
+  "enonce": "Quelle lettre se forme avec les points 1 et 4 en Braille, et par quelle série se prolonge la première (a-j) pour former k-t ?",
+  "choix": [
+   "La lettre C ; en ajoutant le point 6",
+   "La lettre A ; en ajoutant le point 3",
+   "La lettre C ; en ajoutant le point 3",
+   "La lettre C ; en ajoutant les points 3 et 6"
+  ],
+  "reponse_correcte": 2,
+  "corrige_modele": "La lettre C ; en ajoutant le point 3",
+  "explication": "La lettre C est formée des points 1 et 4 ; la série k-t reprend a-j avec le point 3 en plus. Source : Manuel de formation des enseignants en éducation inclusive (édition de juillet 2012), module III, séquence 4.2.2.",
+  "type": "qcm",
+  "points": 1.0
+ },
+ {
+  "id": 7870527,
+  "isAnnale": true,
+  "examen": "CONCOURS",
+  "serie": "PRO",
+  "matiere": "Spécialité",
+  "sujet_label": "Épreuve 14 - Spécialité",
+  "enonce": "Qu'est-ce que la mobilité, et qu'est-ce que l'orientation pour une personne non-voyante ?",
+  "choix": [
+   "Se déplacer en sécurité d'un point à un autre ; apprendre à lire en relief et en braille",
+   "Choisir son parcours scolaire en classe ; situer sa position par rapport aux objets",
+   "Se déplacer en sécurité d'un point à un autre ; situer sa position par rapport aux objets",
+   "Se déplacer en sécurité d'un point à un autre ; choisir sa classe de rattachement"
+  ],
+  "reponse_correcte": 2,
+  "corrige_modele": "Se déplacer en sécurité d'un point à un autre ; situer sa position par rapport aux objets",
+  "explication": "La mobilité est l'habileté à se déplacer en sécurité ; l'orientation est celle de situer sa position par rapport aux objets de l'environnement. Source : Manuel de formation des enseignants en éducation inclusive (édition de juillet 2012), module III, séquence 4.2.1.",
+  "type": "qcm",
+  "points": 1.0
+ },
+ {
+  "id": 7870528,
+  "isAnnale": true,
+  "examen": "CONCOURS",
+  "serie": "PRO",
+  "matiere": "Spécialité",
+  "sujet_label": "Épreuve 14 - Spécialité",
+  "enonce": "À quelle hauteur la canne d'une personne non-voyante doit-elle arriver, et quand l'utilise-t-on ?",
+  "choix": [
+   "Au niveau du sternum ; en classe",
+   "Au niveau du sternum ; en l'absence de guide voyant",
+   "Au niveau de la hanche ; en l'absence de guide voyant",
+   "Au niveau des yeux ; en l'absence de guide voyant"
+  ],
+  "reponse_correcte": 1,
+  "corrige_modele": "Au niveau du sternum ; en l'absence de guide voyant",
+  "explication": "La canne est adaptée à la taille de l'utilisateur, au niveau du sternum, et sert en l'absence d'un guide voyant. Source : Manuel de formation des enseignants en éducation inclusive (édition de juillet 2012), module III, séquence 4.2.1.",
+  "type": "qcm",
+  "points": 1.0
+ },
+ {
+  "id": 7870529,
+  "isAnnale": true,
+  "examen": "CONCOURS",
+  "serie": "PRO",
+  "matiere": "Spécialité",
+  "sujet_label": "Épreuve 14 - Spécialité",
+  "enonce": "Quel vocabulaire privilégier pour un élève non-voyant, et que faut-il éviter dans les mesures et tracés ?",
+  "choix": [
+   "Un vocabulaire spatial précis ; une trop grande précision",
+   "Un vocabulaire spatial précis ; toute manipulation d'objets",
+   "Des expressions comme « là-bas » ; une trop grande précision",
+   "Un vocabulaire spatial précis ; tout matériel en relief"
+  ],
+  "reponse_correcte": 0,
+  "corrige_modele": "Un vocabulaire spatial précis ; une trop grande précision",
+  "explication": "Il faut dire « à gauche du tableau » plutôt que « là-bas » et ne pas exiger de précision au millimètre. Source : Manuel de formation des enseignants en éducation inclusive (édition de juillet 2012), module III, séquence 4.2.",
+  "type": "qcm",
+  "points": 1.0
+ },
+ {
+  "id": 7870530,
+  "isAnnale": true,
+  "examen": "CONCOURS",
+  "serie": "PRO",
+  "matiere": "Spécialité",
+  "sujet_label": "Épreuve 14 - Spécialité",
+  "enonce": "Que signifie un enseignement centré sur l'apprenant, et en quoi les élèves doivent-ils devenir des « têtes bien faites » ?",
+  "choix": [
+   "S'appuyer sur ce que l'élève sait déjà ; des récepteurs de savoirs",
+   "S'appuyer sur le programme ; des apprenants responsables de leurs apprentissages",
+   "S'appuyer sur ce que l'élève sait déjà ; des élèves en compétition",
+   "S'appuyer sur ce que l'élève sait déjà ; des apprenants responsables de leurs apprentissages"
+  ],
+  "reponse_correcte": 3,
+  "corrige_modele": "S'appuyer sur ce que l'élève sait déjà ; des apprenants responsables de leurs apprentissages",
+  "explication": "L'enseignement centré sur l'apprenant part de ses connaissances existantes ; il forme des « têtes bien faites » responsables de leurs apprentissages. Source : Manuel de formation des enseignants en éducation inclusive (édition de juillet 2012), module III, séquence 1.",
+  "type": "qcm",
+  "points": 1.0
+ },
+ {
+  "id": 7870531,
+  "isAnnale": true,
+  "examen": "CONCOURS",
+  "serie": "PRO",
+  "matiere": "Spécialité",
+  "sujet_label": "Épreuve 14 - Spécialité",
+  "enonce": "Que faire si les spécialistes sont absents pour élaborer le PEI, et que doit éviter le PEI ?",
+  "choix": [
+   "Le faire avec l'élève, ses parents et le directeur ; un simple guide pour les enseignants",
+   "Le faire avec l'élève, ses parents et le directeur ; une contrainte administrative",
+   "Y renoncer pour cet élève ; une contrainte administrative pour l'école",
+   "Le confier à l'élève et à ses voisins ; une contrainte administrative pour l'école"
+  ],
+  "reponse_correcte": 1,
+  "corrige_modele": "Le faire avec l'élève, ses parents et le directeur ; une contrainte administrative",
+  "explication": "En l'absence de spécialistes, l'enseignant élabore le PEI avec l'élève, ses parents et le directeur ; il ne doit pas être une contrainte administrative. Source : Manuel de formation des enseignants en éducation inclusive (édition de juillet 2012), module III, séquence 5.",
+  "type": "qcm",
+  "points": 1.0
+ },
+ {
+  "id": 7870532,
+  "isAnnale": true,
+  "examen": "CONCOURS",
+  "serie": "PRO",
+  "matiere": "Spécialité",
+  "sujet_label": "Épreuve 14 - Spécialité",
+  "enonce": "Que doit contenir la description d'une difficulté, première étape du PEI, et à quoi sert-elle ?",
+  "choix": [
+   "Une description détaillée et partagée ; à classer l'élève",
+   "Une description vague et personnelle ; à formuler des activités réalisables",
+   "Une description détaillée et partagée ; à formuler des activités réalisables",
+   "Une note chiffrée ; à formuler des activités réalisables"
+  ],
+  "reponse_correcte": 2,
+  "corrige_modele": "Une description détaillée et partagée ; à formuler des activités réalisables",
+  "explication": "La première étape décrit la difficulté de façon détaillée et compréhensible par tous afin de formuler des activités réalisables. Source : Manuel de formation des enseignants en éducation inclusive (édition de juillet 2012), module III, séquence 5.2.",
+  "type": "qcm",
+  "points": 1.0
+ },
+ {
+  "id": 7870533,
+  "isAnnale": true,
+  "examen": "CONCOURS",
+  "serie": "PRO",
+  "matiere": "Spécialité",
+  "sujet_label": "Épreuve 14 - Spécialité",
+  "enonce": "Selon le manuel, quels avantages l'éducation intégratrice offre-t-elle, et quelle limite ?",
+  "choix": [
+   "Les enfants côtoient leurs pairs ; le système se transforme entièrement pour l'accueillir",
+   "Les enfants côtoient leurs pairs ; l'élève fournit d'énormes efforts pour s'intégrer",
+   "Les enfants sont isolés de leurs pairs ; l'élève fournit d'énormes efforts pour s'intégrer",
+   "Les enfants côtoient leurs pairs ; l'enseignant se spécialise dans chaque handicap"
+  ],
+  "reponse_correcte": 1,
+  "corrige_modele": "Les enfants côtoient leurs pairs ; l'élève fournit d'énormes efforts pour s'intégrer",
+  "explication": "L'éducation intégratrice permet de côtoyer les pairs mais l'élève doit s'adapter au système, ce qui demande d'énormes efforts. Source : Manuel de formation des enseignants en éducation inclusive (édition de juillet 2012), module I, séquence 3.1.4.",
+  "type": "qcm",
+  "points": 1.0
+ },
+ {
+  "id": 7870534,
+  "isAnnale": true,
+  "examen": "CONCOURS",
+  "serie": "PRO",
+  "matiere": "Spécialité",
+  "sujet_label": "Épreuve 14 - Spécialité",
+  "enonce": "Quel rôle revient au directeur d'école dans l'exécution du plan d'amélioration, et à l'inspecteur ?",
+  "choix": [
+   "Premier responsable de l'exécution ; recruter et affecter les enseignants de l'école",
+   "Simple observateur du plan ; soutenir les enseignants et organiser les GAP",
+   "Premier responsable de l'exécution ; soutenir les enseignants et organiser les GAP",
+   "Premier responsable de l'exécution ; remplacer les enseignants absents dans les classes"
+  ],
+  "reponse_correcte": 2,
+  "corrige_modele": "Premier responsable de l'exécution ; soutenir les enseignants et organiser les GAP",
+  "explication": "Le directeur est le premier responsable de l'exécution du plan d'amélioration de l'école ; l'inspecteur soutient les enseignants et organise les GAP. Source : Les innovations pédagogiques au Burkina Faso, unité 9 : l'approche d'encadrement pédagogique, 3.3 Les rôles des acteurs.",
+  "type": "qcm",
+  "points": 1.0
+ },
+ {
+  "id": 7870535,
+  "isAnnale": true,
+  "examen": "CONCOURS",
+  "serie": "PRO",
+  "matiere": "Spécialité",
+  "sujet_label": "Épreuve 14 - Spécialité",
+  "enonce": "Quels éléments contrôle-t-on lors de l'inspection pédagogique, et dans quelle perspective cible-t-on une difficulté ?",
+  "choix": [
+   "La préparation, le matériel, la méthode ; la fortune personnelle de l'enseignant et de sa famille",
+   "La préparation, le matériel, la méthode ; une difficulté professionnelle de l'enseignant via le PAI",
+   "L'effectif de la classe et les bancs ; une difficulté professionnelle de l'enseignant via le PAI",
+   "La préparation, le matériel, la méthode ; la difficulté de tous les élèves via le PAC"
+  ],
+  "reponse_correcte": 1,
+  "corrige_modele": "La préparation, le matériel, la méthode ; une difficulté professionnelle de l'enseignant via le PAI",
+  "explication": "L'inspection pédagogique examine la préparation, le matériel et la méthodologie ; dans la GAR elle cible, par le PAI, une difficulté professionnelle de l'enseignant. Source : Les innovations pédagogiques au Burkina Faso, unité 9 : l'approche d'encadrement pédagogique, 2.2 L'inspection pédagogique.",
+  "type": "qcm",
+  "points": 1.0
+ },
+ {
+  "id": 7870536,
+  "isAnnale": true,
+  "examen": "CONCOURS",
+  "serie": "PRO",
+  "matiere": "Spécialité",
+  "sujet_label": "Épreuve 14 - Spécialité",
+  "enonce": "Combien de volets l'inspection administrative couvre-t-elle, et lequel concerne les titres fonciers de l'école ?",
+  "choix": [
+   "Cinq ; le volet financier",
+   "Quatre ; le volet matériel",
+   "Cinq ; le volet matériel",
+   "Cinq ; le volet social"
+  ],
+  "reponse_correcte": 2,
+  "corrige_modele": "Cinq ; le volet matériel",
+  "explication": "L'inspection administrative couvre cinq volets (pédagogique, administratif, social, matériel et financier) ; le statut juridique du domaine scolaire relève du matériel. Source : Les innovations pédagogiques au Burkina Faso, unité 9 : l'approche d'encadrement pédagogique, 2.3 L'inspection administrative.",
+  "type": "qcm",
+  "points": 1.0
+ },
+ {
+  "id": 7870537,
+  "isAnnale": true,
+  "examen": "CONCOURS",
+  "serie": "PRO",
+  "matiere": "Spécialité",
+  "sujet_label": "Épreuve 14 - Spécialité",
+  "enonce": "Qui est l'acteur principal de son propre encadrement, et que privilégie l'encadrement ?",
+  "choix": [
+   "Le directeur ; l'analyse de sa propre pratique",
+   "L'enseignant ; des conseils imposés de l'extérieur",
+   "L'inspecteur ; l'analyse de sa propre pratique",
+   "L'enseignant ; l'analyse de sa propre pratique"
+  ],
+  "reponse_correcte": 3,
+  "corrige_modele": "L'enseignant ; l'analyse de sa propre pratique",
+  "explication": "Dans la nouvelle approche, l'enseignant est l'acteur principal de son encadrement et analyse lui-même sa pratique. Source : Les innovations pédagogiques au Burkina Faso, unité 9 : l'approche d'encadrement pédagogique, 3.2 Les principes de la GAR.",
+  "type": "qcm",
+  "points": 1.0
+ },
+ {
+  "id": 7870538,
+  "isAnnale": true,
+  "examen": "CONCOURS",
+  "serie": "PRO",
+  "matiere": "Spécialité",
+  "sujet_label": "Épreuve 14 - Spécialité",
+  "enonce": "Quels engagements incombent à l'enseignant dans la mise en œuvre du plan d'amélioration, et quel outil tient-il ?",
+  "choix": [
+   "Assiduité, ponctualité, préparation régulière, corrections ; un cahier de caisse",
+   "Absences tolérées, ponctualité, préparation ; un cahier de bord",
+   "Assiduité, ponctualité ; un cahier de bord",
+   "Assiduité, ponctualité, préparation régulière, corrections ; un cahier de bord"
+  ],
+  "reponse_correcte": 3,
+  "corrige_modele": "Assiduité, ponctualité, préparation régulière, corrections ; un cahier de bord",
+  "explication": "L'enseignant doit assurer assiduité, ponctualité, préparation, devoirs, corrections et évaluations et tenir un cahier de bord. Source : Les innovations pédagogiques au Burkina Faso, unité 9 : l'approche d'encadrement pédagogique, 3.3.1 Le rôle de l'enseignant.",
+  "type": "qcm",
+  "points": 1.0
+ },
+ {
+  "id": 7870539,
+  "isAnnale": true,
+  "examen": "CONCOURS",
+  "serie": "PRO",
+  "matiere": "Spécialité",
+  "sujet_label": "Épreuve 14 - Spécialité",
+  "enonce": "Quel rôle revient au chef de circonscription dans la GAR ?",
+  "choix": [
+   "Insuffler un dynamisme pédagogique et recruter les élèves de l'école",
+   "Insuffler un dynamisme pédagogique et mobiliser des moyens",
+   "Superviser le volet financier et mobiliser des moyens d'amélioration",
+   "Surveiller les congés des enseignants et mobiliser des moyens d'amélioration"
+  ],
+  "reponse_correcte": 1,
+  "corrige_modele": "Insuffler un dynamisme pédagogique et mobiliser des moyens",
+  "explication": "Le chef de CEB insuffle un dynamisme pédagogique, suit l'implantation des outils et recherche et mobilise les moyens d'amélioration. Source : Les innovations pédagogiques au Burkina Faso, unité 9 : l'approche d'encadrement pédagogique, 3.3.4 Le rôle du Chef de circonscription.",
+  "type": "qcm",
+  "points": 1.0
+ },
+ {
+  "id": 7870540,
+  "isAnnale": true,
+  "examen": "CONCOURS",
+  "serie": "PRO",
+  "matiere": "Spécialité",
+  "sujet_label": "Épreuve 14 - Spécialité",
+  "enonce": "Selon la Charte africaine, quel critère préside au recrutement dans le service public, et quelle liberté est reconnue à l'agent ?",
+  "choix": [
+   "Le mérite ; la liberté d'expression et d'association",
+   "L'ancienneté ; la liberté d'expression et d'association",
+   "Le mérite ; l'obligation de silence absolue",
+   "Le mérite ; la liberté de refuser toute évaluation"
+  ],
+  "reponse_correcte": 0,
+  "corrige_modele": "Le mérite ; la liberté d'expression et d'association",
+  "explication": "La Charte prévoit un recrutement fondé sur le mérite et reconnaît la liberté d'expression et d'association. Source : Charte africaine sur les valeurs et principes du service public et de l'administration, articles 15 et 19.",
+  "type": "qcm",
+  "points": 1.0
+ },
+ {
+  "id": 7870541,
+  "isAnnale": true,
+  "examen": "CONCOURS",
+  "serie": "PRO",
+  "matiere": "Spécialité",
+  "sujet_label": "Épreuve 14 - Spécialité",
+  "enonce": "Que traitent les articles 11 et 12 de la Charte africaine du service public ?",
+  "choix": [
+   "Les conflits d'intérêts et la confidentialité ; la déclaration des biens",
+   "La déclaration des biens ; la lutte contre la corruption",
+   "Les conflits d'intérêts et la confidentialité ; la liberté d'association",
+   "Les conflits d'intérêts et la confidentialité ; la lutte contre la corruption"
+  ],
+  "reponse_correcte": 3,
+  "corrige_modele": "Les conflits d'intérêts et la confidentialité ; la lutte contre la corruption",
+  "explication": "L'article 11 traite des conflits d'intérêts et de la confidentialité, l'article 12 de la lutte contre la corruption. Source : Charte africaine sur les valeurs et principes du service public et de l'administration, articles 11 et 12.",
+  "type": "qcm",
+  "points": 1.0
+ },
+ {
+  "id": 7870542,
+  "isAnnale": true,
+  "examen": "CONCOURS",
+  "serie": "PRO",
+  "matiere": "Spécialité",
+  "sujet_label": "Épreuve 14 - Spécialité",
+  "enonce": "Pour les concours spéciaux d'accès à l'emploi d'inspecteur, quelle limite d'âge et quelles durées de formation ?",
+  "choix": [
+   "47 ans ; neuf mois (échelle 2) et dix-huit mois (échelle 3)",
+   "55 ans ; dix-huit mois (échelle 2) et neuf mois (échelle 3)",
+   "55 ans ; vingt-quatre mois pour tous",
+   "55 ans ; neuf mois (échelle 2) et dix-huit mois (échelle 3)"
+  ],
+  "reponse_correcte": 3,
+  "corrige_modele": "55 ans ; neuf mois (échelle 2) et dix-huit mois (échelle 3)",
+  "explication": "Les concours spéciaux admettent des candidats de 55 ans au plus ; la formation dure neuf mois pour l'échelle 2 et dix-huit mois pour l'échelle 3. Source : Décret n°2020-0245 portant statut particulier du métier éducation, formation et promotion de l'emploi, article 40.",
+  "type": "qcm",
+  "points": 1.0
+ },
+ {
+  "id": 7870543,
+  "isAnnale": true,
+  "examen": "CONCOURS",
+  "serie": "PRO",
+  "matiere": "Spécialité",
+  "sujet_label": "Épreuve 14 - Spécialité",
+  "enonce": "Que fait l'inspecteur pour la recherche et pour la mobilisation sociale ?",
+  "choix": [
+   "Il dirige la recherche-action ; il participe à la mobilisation sociale",
+   "Il contribue à la recherche-action ; il participe à la mobilisation sociale",
+   "Il contribue à la recherche-action ; il organise les élections locales",
+   "Il interdit la recherche-action ; il participe à la mobilisation sociale"
+  ],
+  "reponse_correcte": 1,
+  "corrige_modele": "Il contribue à la recherche-action ; il participe à la mobilisation sociale",
+  "explication": "Parmi ses attributions : contribuer à la recherche-action et participer à la mobilisation sociale en faveur de l'éducation. Source : Décret n°2020-0245 portant statut particulier du métier éducation, formation et promotion de l'emploi, article 34.",
+  "type": "qcm",
+  "points": 1.0
+ },
+ {
+  "id": 7870544,
+  "isAnnale": true,
+  "examen": "CONCOURS",
+  "serie": "PRO",
+  "matiere": "Spécialité",
+  "sujet_label": "Épreuve 14 - Spécialité",
+  "enonce": "Que fait l'inspecteur pour la formation des personnels, et pour les outils d'évaluation ?",
+  "choix": [
+   "Il assure la formation continue et participe à la formation initiale ; il corrige les copies des élèves",
+   "Il assure la formation continue et participe à la formation initiale ; il conçoit les outils d'évaluation",
+   "Il n'intervient pas en formation ; il conçoit les outils d'évaluation",
+   "Il assure la formation initiale ; il conçoit les outils d'évaluation"
+  ],
+  "reponse_correcte": 1,
+  "corrige_modele": "Il assure la formation continue et participe à la formation initiale ; il conçoit les outils d'évaluation",
+  "explication": "L'IEPENF assure la formation continue, participe à la formation initiale et conçoit les outils d'évaluation des apprentissages. Source : Décret n°2020-0245 portant statut particulier du métier éducation, formation et promotion de l'emploi, article 34.",
+  "type": "qcm",
+  "points": 1.0
+ },
+ {
+  "id": 7870545,
+  "isAnnale": true,
+  "examen": "CONCOURS",
+  "serie": "PRO",
+  "matiere": "Spécialité",
+  "sujet_label": "Épreuve 14 - Spécialité",
+  "enonce": "Dans quelles catégories sont classés les professeurs certifiés des écoles et les professeurs des écoles ?",
+  "choix": [
+   "Catégorie A, échelle 3 ; catégorie B, échelle 1",
+   "Catégorie A, échelle 2 ; catégorie B, échelle 1",
+   "Catégorie A, échelle 3 ; catégorie B, échelle 2",
+   "Catégorie A, échelle 1 ; catégorie B, échelle 1"
+  ],
+  "reponse_correcte": 0,
+  "corrige_modele": "Catégorie A, échelle 3 ; catégorie B, échelle 1",
+  "explication": "Les professeurs certifiés des écoles sont en catégorie A, échelle 3 ; les professeurs des écoles en catégorie B, échelle 1. Source : Décret n°2020-0245 portant statut particulier du métier éducation, formation et promotion de l'emploi, articles 28 et 33.",
+  "type": "qcm",
+  "points": 1.0
+ },
+ {
+  "id": 7870546,
+  "isAnnale": true,
+  "examen": "CONCOURS",
+  "serie": "PRO",
+  "matiere": "Spécialité",
+  "sujet_label": "Épreuve 14 - Spécialité",
+  "enonce": "Que doit assurer le fonctionnaire en toutes circonstances, et à l'égard de qui évite-t-il toute attitude discriminatoire ?",
+  "choix": [
+   "Ses fonctions en toute impartialité ; les usagers du service public",
+   "Ses fonctions en toute impartialité ; ses collègues",
+   "Ses fonctions selon ses convictions ; les usagers du service public",
+   "Ses fonctions en toute impartialité ; ses supérieurs"
+  ],
+  "reponse_correcte": 0,
+  "corrige_modele": "Ses fonctions en toute impartialité ; les usagers du service public",
+  "explication": "Le fonctionnaire assure ses fonctions en toute impartialité et évite toute attitude discriminatoire à l'égard des usagers. Source : Loi n°081-2015/CNT portant statut général de la Fonction publique d'État, article 44.",
+  "type": "qcm",
+  "points": 1.0
+ },
+ {
+  "id": 7870547,
+  "isAnnale": true,
+  "examen": "CONCOURS",
+  "serie": "PRO",
+  "matiere": "Spécialité",
+  "sujet_label": "Épreuve 14 - Spécialité",
+  "enonce": "Que doit justifier tout candidat à un poste d'enseignement, et qui définit les plans de formation des enseignants ?",
+  "choix": [
+   "Le diplôme ou titre requis ; chaque établissement",
+   "Une expérience de cinq ans ; l'État",
+   "Le diplôme ou titre requis ; l'État",
+   "Le diplôme ou titre requis ; les syndicats"
+  ],
+  "reponse_correcte": 2,
+  "corrige_modele": "Le diplôme ou titre requis ; l'État",
+  "explication": "Tout candidat doit justifier du diplôme ou titre de capacité requis ; l'État définit les plans de formation des enseignants. Source : Loi n°013-2007/AN portant loi d'orientation de l'éducation, articles 48 et 50.",
+  "type": "qcm",
+  "points": 1.0
+ },
+ {
+  "id": 7870548,
+  "isAnnale": true,
+  "examen": "CONCOURS",
+  "serie": "PRO",
+  "matiere": "Spécialité",
+  "sujet_label": "Épreuve 14 - Spécialité",
+  "enonce": "À quelle condition les ONG participent-elles aux programmes d'éducation, et qui peut être associé aux décisions des structures éducatives ?",
+  "choix": [
+   "Une convention avec le ministère ; les acteurs de la communauté éducative",
+   "Une convention avec le ministère ; les enseignants",
+   "Une simple déclaration au maire ; les acteurs de la communauté éducative",
+   "Aucune condition ; les acteurs de la communauté éducative"
+  ],
+  "reponse_correcte": 0,
+  "corrige_modele": "Une convention avec le ministère ; les acteurs de la communauté éducative",
+  "explication": "Les ONG interviennent sur convention avec le ministère ; la communauté éducative peut être associée aux décisions. Source : Loi n°013-2007/AN portant loi d'orientation de l'éducation, articles 44 et 45.",
+  "type": "qcm",
+  "points": 1.0
+ },
+ {
+  "id": 7870549,
+  "isAnnale": true,
+  "examen": "CONCOURS",
+  "serie": "PRO",
+  "matiere": "Spécialité",
+  "sujet_label": "Épreuve 14 - Spécialité",
+  "enonce": "Qui est civilement responsable des dommages causés par les élèves, et durant quelle période ?",
+  "choix": [
+   "Les parents ; durant le séjour des élèves à l'école",
+   "Les structures éducatives ; pendant les vacances scolaires",
+   "Les structures éducatives ; durant le séjour des élèves à l'école",
+   "Le directeur personnellement ; durant le séjour des élèves à l'école"
+  ],
+  "reponse_correcte": 2,
+  "corrige_modele": "Les structures éducatives ; durant le séjour des élèves à l'école",
+  "explication": "Les structures éducatives sont civilement responsables des faits et dommages commis par les élèves durant leur séjour à l'école. Source : Loi n°013-2007/AN portant loi d'orientation de l'éducation, article 43.",
+  "type": "qcm",
+  "points": 1.0
+ },
+ {
+  "id": 7870550,
+  "isAnnale": true,
+  "examen": "CONCOURS",
+  "serie": "PRO",
+  "matiere": "Spécialité",
+  "sujet_label": "Épreuve 14 - Spécialité",
+  "enonce": "Quelle action la PNG exige-t-elle pour éliminer les inégalités, et sur quel horizon s'inscrit la lutte ?",
+  "choix": [
+   "Des actions particulières en faveur des femmes et des hommes ; le court terme",
+   "L'application des mêmes règles à tous ; le long terme",
+   "Des quotas définitifs ; le long terme",
+   "Des actions particulières en faveur des femmes et des hommes ; le long terme"
+  ],
+  "reponse_correcte": 3,
+  "corrige_modele": "Des actions particulières en faveur des femmes et des hommes ; le long terme",
+  "explication": "L'élimination des inégalités nécessite des actions spécifiques en faveur des femmes et des hommes ; la lutte s'inscrit dans le long terme. Source : Politique nationale genre (2009), 2.2 Principes directeurs.",
+  "type": "qcm",
+  "points": 1.0
+ },
+ {
+  "id": 7870551,
+  "isAnnale": true,
+  "examen": "CONCOURS",
+  "serie": "PRO",
+  "matiere": "Spécialité",
+  "sujet_label": "Épreuve 14 - Spécialité",
+  "enonce": "Sur quelles valeurs la PNG se fonde-t-elle, et dans quelle perspective s'inscrit-elle ?",
+  "choix": [
+   "Les valeurs culturelles et religieuses positives ; l'approche charitable",
+   "Le rejet des valeurs culturelles ; l'approche droit pour l'égalité et l'équité",
+   "Les valeurs culturelles et religieuses positives ; l'approche droit pour l'égalité et l'équité",
+   "Les valeurs importées ; l'approche droit pour l'égalité et l'équité"
+  ],
+  "reponse_correcte": 2,
+  "corrige_modele": "Les valeurs culturelles et religieuses positives ; l'approche droit pour l'égalité et l'équité",
+  "explication": "La PNG s'appuie sur les normes et valeurs culturelles et religieuses positives et s'inscrit dans l'approche droit. Source : Politique nationale genre (2009), 2.2 Principes directeurs.",
+  "type": "qcm",
+  "points": 1.0
+ },
+ {
+  "id": 7870552,
+  "isAnnale": true,
+  "examen": "CONCOURS",
+  "serie": "PRO",
+  "matiere": "Spécialité",
+  "sujet_label": "Épreuve 14 - Spécialité",
+  "enonce": "Quel axe de la PNG vise l'élimination des violences, et lequel le développement d'un partenariat actif ?",
+  "choix": [
+   "L'institutionnalisation du genre ; le partenariat actif en faveur du genre",
+   "Le respect des droits ; l'accès aux ressources",
+   "Le changement de comportements ; le partenariat actif en faveur du genre",
+   "Le respect des droits ; le partenariat actif en faveur du genre"
+  ],
+  "reponse_correcte": 3,
+  "corrige_modele": "Le respect des droits ; le partenariat actif en faveur du genre",
+  "explication": "Un axe promeut le respect des droits et l'élimination des violences ; un autre le développement d'un partenariat actif. Source : Politique nationale genre (2009), 2.5 Axes stratégiques.",
+  "type": "qcm",
+  "points": 1.0
+ },
+ {
+  "id": 7870553,
+  "isAnnale": true,
+  "examen": "CONCOURS",
+  "serie": "PRO",
+  "matiere": "Spécialité",
+  "sujet_label": "Épreuve 14 - Spécialité",
+  "enonce": "Que sont le COREPGenre et le COCOPGenre ?",
+  "choix": [
+   "Le conseil régional ; le conseil provincial pour la promotion du genre",
+   "Le conseil régional ; le conseil communal pour la promotion du genre",
+   "Le conseil national ; le conseil communal pour la promotion du genre",
+   "Le comité régional ; le comité communal d'orientation"
+  ],
+  "reponse_correcte": 1,
+  "corrige_modele": "Le conseil régional ; le conseil communal pour la promotion du genre",
+  "explication": "Le COREPGenre est régional et le COCOPGenre communal, après le CONAPGenre national. Source : Politique nationale genre (2009), 3.1 Dispositif institutionnel.",
+  "type": "qcm",
+  "points": 1.0
+ },
+ {
+  "id": 7870554,
+  "isAnnale": true,
+  "examen": "CONCOURS",
+  "serie": "PRO",
+  "matiere": "Spécialité",
+  "sujet_label": "Épreuve 14 - Spécialité",
+  "enonce": "Quels cycles marquent la décentralisation, et combien de communes urbaines avaient des organes élus en 1998 puis ensuite ?",
+  "choix": [
+   "Cycle I 1993-2003 et cycle II 2004-2015 ; 13 puis 49",
+   "Cycle I 1998-2003 et cycle II 2004-2015 ; 33 puis 49",
+   "Cycle I 1993-2003 et cycle II 2007-2015 ; 33 puis 49",
+   "Cycle I 1993-2003 et cycle II 2004-2015 ; 33 puis 49"
+  ],
+  "reponse_correcte": 3,
+  "corrige_modele": "Cycle I 1993-2003 et cycle II 2004-2015 ; 33 puis 49",
+  "explication": "Le cycle I couvre 1993-2003 avec 33 puis 49 communes urbaines ; le cycle II (2004-2015) a généralisé la communalisation. Source : Politique nationale de décentralisation au Burkina Faso, acquis à consolider.",
+  "type": "qcm",
+  "points": 1.0
+ },
+ {
+  "id": 7870555,
+  "isAnnale": true,
+  "examen": "CONCOURS",
+  "serie": "PRO",
+  "matiere": "Spécialité",
+  "sujet_label": "Épreuve 14 - Spécialité",
+  "enonce": "Quelle instance assure le suivi institutionnalisé de la décentralisation, et qu'est-ce qui la rend irréversible ?",
+  "choix": [
+   "La CONAD ; son ancrage institutionnel et constitutionnel",
+   "La CONAD ; une simple circulaire",
+   "Le Haut Conseil du dialogue social ; son ancrage institutionnel et constitutionnel",
+   "La CONAD ; le bon vouloir des élus"
+  ],
+  "reponse_correcte": 0,
+  "corrige_modele": "La CONAD ; son ancrage institutionnel et constitutionnel",
+  "explication": "La Conférence nationale de la décentralisation assure le suivi ; l'ancrage institutionnel, dont la constitutionnalisation, rend le processus irréversible. Source : Politique nationale de décentralisation au Burkina Faso, acquis à consolider.",
+  "type": "qcm",
+  "points": 1.0
+ },
+ {
+  "id": 7870556,
+  "isAnnale": true,
+  "examen": "CONCOURS",
+  "serie": "PRO",
+  "matiere": "Spécialité",
+  "sujet_label": "Épreuve 14 - Spécialité",
+  "enonce": "Comment les règles de classe doivent-elles être présentées, et pourquoi les élèves les respectent-ils mieux ?",
+  "choix": [
+   "Positives et visibles de tous ; ils ont participé à leur élaboration",
+   "Positives et visibles de tous ; elles leur sont imposées",
+   "Formulées en interdits, visibles de tous ; ils ont participé à leur élaboration",
+   "Positives mais cachées dans le cahier du maître ; ils ont participé à leur élaboration"
+  ],
+  "reponse_correcte": 0,
+  "corrige_modele": "Positives et visibles de tous ; ils ont participé à leur élaboration",
+  "explication": "Les règles sont formulées positivement et affichées ; les élèves les respectent mieux quand ils ont participé à leur élaboration, ce qui est un apprentissage de la vie démocratique. Source : Manuel de formation des enseignants en éducation inclusive (édition de juillet 2012), module III, séquence 2.",
+  "type": "qcm",
+  "points": 1.0
+ },
+ {
+  "id": 7870557,
+  "isAnnale": true,
+  "examen": "CONCOURS",
+  "serie": "PRO",
+  "matiere": "Spécialité",
+  "sujet_label": "Épreuve 14 - Spécialité",
+  "enonce": "Que doit contenir le PEI, et quelle composante suit l'enfant à la maison ?",
+  "choix": [
+   "La situation, les objectifs, les activités et les partenaires ; la composante thérapeutique",
+   "Le bulletin de notes ; la composante familiale",
+   "La situation, les objectifs, les activités et les partenaires ; la composante familiale",
+   "La situation, les objectifs, les activités et les partenaires ; la composante pédagogique"
+  ],
+  "reponse_correcte": 2,
+  "corrige_modele": "La situation, les objectifs, les activités et les partenaires ; la composante familiale",
+  "explication": "Le PEI rappelle la situation de l'enfant, fixe les objectifs, indique les activités et les partenaires ; la composante familiale assure le suivi à la maison. Source : Manuel de formation des enseignants en éducation inclusive (édition de juillet 2012), module III, séquence 5.2.",
+  "type": "qcm",
+  "points": 1.0
+ },
+ {
+  "id": 7870558,
+  "isAnnale": true,
+  "examen": "CONCOURS",
+  "serie": "PRO",
+  "matiere": "Spécialité",
+  "sujet_label": "Épreuve 14 - Spécialité",
+  "enonce": "Quel risque l'internat des écoles spécialisées entraîne-t-il, et pourquoi ces structures sont-elles peu durables ?",
+  "choix": [
+   "L'éloignement de l'enfant de sa famille ; elles sont financées par l'État",
+   "Un rapprochement avec la famille ; elles dépendent de financements extérieurs",
+   "L'éloignement de l'enfant de sa famille ; elles dépendent de financements extérieurs",
+   "L'éloignement de l'enfant de sa famille ; elles sont gratuites"
+  ],
+  "reponse_correcte": 2,
+  "corrige_modele": "L'éloignement de l'enfant de sa famille ; elles dépendent de financements extérieurs",
+  "explication": "L'internat éloigne l'enfant de sa famille et les structures spécialisées, coûteuses, dépendent largement de donateurs extérieurs. Source : Manuel de formation des enseignants en éducation inclusive (édition de juillet 2012), module I, séquence 3.1.2.",
+  "type": "qcm",
+  "points": 1.0
+ },
+ {
+  "id": 7870559,
+  "isAnnale": true,
+  "examen": "CONCOURS",
+  "serie": "PRO",
+  "matiere": "Spécialité",
+  "sujet_label": "Épreuve 14 - Spécialité",
+  "enonce": "Quels sont les trois outils de la GAR à l'ACDI, et quel résultat est de long terme ?",
+  "choix": [
+   "Modèle logique, cadre de mesure du rendement, registre de risque ; le résultat ultime",
+   "Modèle logique, cadre de mesure du rendement, registre de risque ; les résultats immédiats",
+   "Modèle logique, budget annuel, registre de risque ; le résultat ultime",
+   "Modèle logique, cadre de mesure du rendement, plan de passation ; le résultat ultime"
+  ],
+  "reponse_correcte": 0,
+  "corrige_modele": "Modèle logique, cadre de mesure du rendement, registre de risque ; le résultat ultime",
+  "explication": "L'ACDI utilise le modèle logique, le cadre de mesure du rendement et le registre de risque ; le résultat ultime est de long terme. Source : La gestion axée sur les résultats à l'ACDI : guide pratique.",
+  "type": "qcm",
+  "points": 1.0
+ }
+]
