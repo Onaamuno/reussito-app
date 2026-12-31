@@ -8,6 +8,69 @@
    "file": "test_iep.json",
    "sha256": "0aa4234646e5fd3e834b12c57736c8625b072d28ab2b8ec863bff1bd64de0a98",
    "count": 60
+  },
+  {
+   "name": "bepc_anglais",
+   "version": 1,
+   "path": "assets/data/bepc/annales-anglais-3e.json",
+   "file": "bepc_anglais.json",
+   "sha256": "b2414e8ab0fa58bda0dfd89ce2f7a2ee9aa9ecb897eabcaba1503846ef059515",
+   "count": 76,
+   "dv": 364
+  },
+  {
+   "name": "bepc_ecm",
+   "version": 1,
+   "path": "assets/data/bepc/annales-ecm-3e.json",
+   "file": "bepc_ecm.json",
+   "sha256": "97a1f7a85dc0370e6de508414d3c1cea4ae251430999266ea8866e3d10670106",
+   "count": 5,
+   "dv": 364
+  },
+  {
+   "name": "bepc_francais",
+   "version": 1,
+   "path": "assets/data/bepc/annales-francais-3e.json",
+   "file": "bepc_francais.json",
+   "sha256": "cd1e122e757a36480ef6a189496f8f5ee8adc25210c3ce76fccff3a68af2b9e1",
+   "count": 63,
+   "dv": 364
+  },
+  {
+   "name": "bepc_pc",
+   "version": 1,
+   "path": "assets/data/bepc/annales-pc-3e.json",
+   "file": "bepc_pc.json",
+   "sha256": "23987da3acb0a0ebca41995a368d7e0faeb4f4929c019c27e8eecfa9e370baf8",
+   "count": 62,
+   "dv": 364
+  },
+  {
+   "name": "bepc_svt",
+   "version": 1,
+   "path": "assets/data/bepc/annales-svt-3e.json",
+   "file": "bepc_svt.json",
+   "sha256": "cee1e1ba04f3a2cdb22b4b52866c4dfd1b79f96ddb1ea5267997382a22de2dbc",
+   "count": 81,
+   "dv": 364
+  },
+  {
+   "name": "bepc_maths",
+   "version": 3,
+   "path": "assets/data/bepc/annales-maths-3e.json",
+   "file": "bepc_maths.json",
+   "sha256": "e70690a58751558211d26717e53087de3fcecf7b0814299b11e1db7b9127e0a8",
+   "count": 90,
+   "dv": 365
+  },
+  {
+   "name": "bepc_hg",
+   "version": 2,
+   "path": "assets/data/bepc/annales-hg-3e.json",
+   "file": "bepc_hg.json",
+   "sha256": "3d3acb0184f2c521d18385d57c7cdd6fdc6a1c0736a89d1a6138d1b6b2f3d253",
+   "count": 64,
+   "dv": 366
   }
  ]
 }
